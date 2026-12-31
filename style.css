@@ -20,3 +20,13 @@ h1{font-weight:400;font-size:1.6rem;text-align:center;margin:2.5rem 0}
 .sher p{margin:0}
 .sher .en{color:var(--soft);font-style:italic;margin-top:.6rem;direction:ltr}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;color:var(--accent)}
+.takhallus{color:#c0101a;font-weight:700}
+.is-home{max-width:58rem}
+.home{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem}
+.card{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:1.5rem 1rem;border:1px solid var(--line);border-top:3px solid var(--accent)}
+.card p{margin:0}
+.card .en{font-style:italic;color:var(--soft);margin-top:.6rem}
+.card:first-child{grid-column:1/-1;background:var(--accent);color:#fff;padding:3.5rem 1rem;font-size:1.5rem}
+.card:first-child:hover{color:#fff}
+.card:first-child .en{color:#f1e3e0}
+@media(max-width:40rem){.home{grid-template-columns:1fr}.card:first-child{font-size:1.15rem}}
